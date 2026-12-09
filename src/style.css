@@ -1,0 +1,152 @@
+
+* {
+  margin: 0;
+    padding: 0;
+      box-sizing: border-box;
+      }
+
+      body {
+        font-family: Arial, sans-serif;
+          background: #f1f5fb;
+            color: #172554;
+            }
+
+            .header {
+              background: #101d3b;
+                color: white;
+                  padding: 25px 7%;
+                    border-bottom: 3px solid #38bdf8;
+                    }
+
+                    .header h1 {
+                      font-size: 27px;
+                        margin-bottom: 8px;
+                        }
+
+                        .header p {
+                          color: #cbd5e1;
+                            font-size: 14px;
+                            }
+
+                            main {
+                              max-width: 1050px;
+                                margin: auto;
+                                  padding: 25px 18px;
+                                  }
+
+                                  .hero {
+                                    background: linear-gradient(120deg, #142b55, #1765a5);
+                                      color: white;
+                                        padding: 45px 25px;
+                                          border-radius: 15px;
+                                            text-align: center;
+                                              margin-bottom: 25px;
+                                              }
+
+                                              .hero h2 {
+                                                font-size: 28px;
+                                                  margin-bottom: 15px;
+                                                  }
+
+                                                  .hero p {
+                                                    color: #dbeafe;
+                                                      line-height: 1.6;
+                                                      }
+
+                                                      .search-box {
+                                                        background: white;
+                                                          padding: 30px;
+                                                            border-radius: 15px;
+                                                              box-shadow: 0 5px 25px rgba(0,0,0,0.08);
+                                                                margin-bottom: 25px;
+                                                                }
+
+                                                                .search-box h2 {
+                                                                  font-size: 23px;
+                                                                    margin-bottom: 25px;
+                                                                      color: #123568;
+                                                                      }
+
+                                                                      label {
+                                                                        display: block;
+                                                                          font-weight: bold;
+                                                                            margin: 15px 0 8px;
+                                                                              color: #334155;
+                                                                              }
+
+                                                                              input, select {
+                                                                                width: 100%;
+                                                                                  padding: 14px;
+                                                                                    border: 1px solid #cbd5e1;
+                                                                                      border-radius: 8px;
+                                                                                        font-size: 15px;
+                                                                                          background: #f8fafc;
+                                                                                            outline: none;
+                                                                                            }
+
+                                                                                            input:focus, select:focus {
+                                                                                              border-color: #1683d8;
+                                                                                              }
+
+                                                                                              button {
+                                                                                                width: 100%;
+                                                                                                  padding: 15px;
+                                                                                                    margin-top: 25px;
+                                                                                                      background: #0879d1;
+                                                                                                        color: white;
+                                                                                                          border: none;
+                                                                                                            border-radius: 8px;
+                                                                                                              font-size: 17px;
+                                                                                                                font-weight: bold;
+                                                                                                                  cursor: pointer;
+                                                                                                                  }
+
+                                                                                                                  button:hover {
+                                                                                                                    background: #075da5;
+                                                                                                                    }
+
+                                                                                                                    #result {
+                                                                                                                      margin-top: 20px;
+                                                                                                                        line-height: 1.8;
+                                                                                                                        }
+
+                                                                                                                        .features {
+                                                                                                                          background: white;
+                                                                                                                            padding: 30px;
+                                                                                                                              border-radius: 15px;
+                                                                                                                                box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+                                                                                                                                }
+
+                                                                                                                                .features h2 {
+                                                                                                                                  margin-bottom: 20px;
+                                                                                                                                  }
+
+                                                                                                                                  .features p {
+                                                                                                                                    padding: 12px;
+                                                                                                                                      margin: 8px 0;
+                                                                                                                                        background: #eff6ff;
+                                                                                                                                          border-radius: 8px;
+                                                                                                                                          }
+
+                                                                                                                                          footer {
+                                                                                                                                            background: #101d3b;
+                                                                                                                                              color: white;
+                                                                                                                                                text-align: center;
+                                                                                                                                                  padding: 25px 15px;
+                                                                                                                                                    font-size: 13px;
+                                                                                                                                                    }
+
+                                                                                                                                                    @media (max-width: 600px) {
+                                                                                                                                                      .hero h2 {
+                                                                                                                                                          font-size: 23px;
+                                                                                                                                                            }
+
+                                                                                                                                                              .search-box {
+                                                                                                                                                                  padding: 20px;
+                                                                                                                                                                    }
+
+                                                                                                                                                                      .header h1 {
+                                                                                                                                                                          font-size: 23px;
+                                                                                                                                                                            }
+                                                                                                                                                                            }
+                                                                                                                                                                            
